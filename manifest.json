@@ -1,0 +1,72 @@
+{
+  "generated": "2026-03-29T15:50:50.094680+00:00",
+  "policy": "base_models_only",
+  "models": [
+    {
+      "name": "Qwen3.5-9B-Q4_K_M.gguf",
+      "role": "judge",
+      "status": "production",
+      "size_bytes": 5680522464,
+      "size_gb": 5.3,
+      "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+      "publisher": "Qwen (Alibaba Cloud)",
+      "license": "Apache-2.0",
+      "modified": false
+    },
+    {
+      "name": "Qwen3.5-2B-Q4_K_M.gguf",
+      "role": "recorder",
+      "status": "production",
+      "size_bytes": 1280835840,
+      "size_gb": 1.2,
+      "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+      "publisher": "Qwen (Alibaba Cloud)",
+      "license": "Apache-2.0",
+      "modified": false
+    },
+    {
+      "name": "Qwen3.5-27B-Q4_K_M.gguf",
+      "role": "heavy_judge",
+      "status": "vault",
+      "size_bytes": 16740812704,
+      "size_gb": 15.6,
+      "sha256": "84b5f7f112156d63836a01a69dc3f11a6ba63b10a23b8ca7a7efaf52d5a2d806",
+      "publisher": "Qwen (Alibaba Cloud)",
+      "license": "Apache-2.0",
+      "modified": false
+    },
+    {
+      "name": "Qwen3.5-27B-Q8_0.gguf",
+      "role": "reference",
+      "status": "vault",
+      "size_bytes": 28595763104,
+      "size_gb": 26.6,
+      "sha256": "6b0a101b0a86697fe11eabcc1a7db72699a9f3d4b18b6a1ac75ea3fb2c26c450",
+      "publisher": "Qwen (Alibaba Cloud)",
+      "license": "Apache-2.0",
+      "modified": false
+    },
+    {
+      "name": "Qwen3.5-0.8B-Q4_K_M.gguf",
+      "role": "micro_recorder",
+      "status": "vault",
+      "size_bytes": 532517120,
+      "size_gb": 0.5,
+      "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517",
+      "publisher": "Qwen (Alibaba Cloud)",
+      "license": "Apache-2.0",
+      "modified": false
+    },
+    {
+      "name": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+      "role": "legacy",
+      "status": "vault",
+      "size_bytes": 4683074240,
+      "size_gb": 4.4,
+      "sha256": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423",
+      "publisher": "Qwen (Alibaba Cloud)",
+      "license": "Apache-2.0",
+      "modified": false
+    }
+  ]
+}
